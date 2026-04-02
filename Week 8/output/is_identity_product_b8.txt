@@ -1,0 +1,2 @@
+A*I==A: Yes
+I*A==A: Yes

@@ -1,0 +1,1 @@
+is_upper=1 / is_lower=0

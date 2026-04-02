@@ -1,0 +1,6 @@
+2023-10-01 10:00:00 [INFO] System started
+2023-10-01 10:05:01 [WARN] High memory usage
+2023-10-01 10:10:22 [ERROR] Connection lost
+2023-10-01 10:15:00 [INFO] Retrying connection
+2023-10-01 10:15:05 [ERROR] Failed to connect
+2023-10-01 10:20:00 [INFO] Shutting down
