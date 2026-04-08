@@ -1,0 +1,1 @@
+count=4 / missing=3 / min=-3.20 / max=10.50 / mean=3.02

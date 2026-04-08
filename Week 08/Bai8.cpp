@@ -94,7 +94,7 @@ int main() {
     mulMatrix(A, I, AI);
     mulMatrix(I, A, IA);
 
-    ofstream out("output/is_identity_product_b8.txt");
+    ofstream out("output/is_identity_product.txt");
     out << "A*I==A: " << (sameMatrix(A, AI) ? "Yes" : "No") << "\n";
     out << "I*A==A: " << (sameMatrix(A, IA) ? "Yes" : "No") << "\n";
     out.close();

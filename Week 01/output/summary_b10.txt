@@ -1,0 +1,1 @@
+INFO=3 / WARN=1 / ERROR=2 / first_error=2023-10-01 10:10:22 / last_error=2023-10-01 10:15:05

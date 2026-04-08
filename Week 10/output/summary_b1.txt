@@ -1,0 +1,4 @@
+valid_count=3
+missing_count=2
+mean=20.000000
+std=10.000000
